@@ -1,0 +1,24 @@
+{"timestamp": "2026-12-28T12:17:55.810057+00:00", "company": "GreyLabs AI", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.811053+00:00", "company": "Agentic Universe (FORMI)", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.811053+00:00", "company": "Refold AI", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.812053+00:00", "company": "Isomorph AI", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.813056+00:00", "company": "Dialoft AI", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.814054+00:00", "company": "Vraify", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.815053+00:00", "company": "Opex Labs", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.816053+00:00", "company": "Arcfront", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.816053+00:00", "company": "Turing Enterprise AI", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.817054+00:00", "company": "Bitscale", "from_stage": null, "to_stage": "drafted", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.818053+00:00", "company": "GreyLabs AI", "from_stage": "drafted", "to_stage": "approved", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.819052+00:00", "company": "Agentic Universe (FORMI)", "from_stage": "drafted", "to_stage": "approved", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.819052+00:00", "company": "Refold AI", "from_stage": "drafted", "to_stage": "approved", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.820052+00:00", "company": "Isomorph AI", "from_stage": "drafted", "to_stage": "approved", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.821052+00:00", "company": "Dialoft AI", "from_stage": "drafted", "to_stage": "approved", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.822053+00:00", "company": "Vraify", "from_stage": "drafted", "to_stage": "approved", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.822053+00:00", "company": "GreyLabs AI", "from_stage": "approved", "to_stage": "sent", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.823055+00:00", "company": "Agentic Universe (FORMI)", "from_stage": "approved", "to_stage": "sent", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.825060+00:00", "company": "Refold AI", "from_stage": "approved", "to_stage": "sent", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.826056+00:00", "company": "Isomorph AI", "from_stage": "approved", "to_stage": "sent", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.827055+00:00", "company": "GreyLabs AI", "from_stage": "sent", "to_stage": "replied", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.827055+00:00", "company": "Agentic Universe (FORMI)", "from_stage": "sent", "to_stage": "replied", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.828054+00:00", "company": "GreyLabs AI", "from_stage": "replied", "to_stage": "meeting", "note": "Demo seed event", "demo": true}
+{"timestamp": "2026-12-28T12:17:55.829055+00:00", "company": "Agentic Universe (FORMI)", "from_stage": "sent", "to_stage": "lost", "note": "Demo seed event", "demo": true}
