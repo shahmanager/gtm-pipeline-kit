@@ -42,7 +42,7 @@ Subject: Idea for Bitscale GTM rollout
 
 Hi Founder,
 
-I saw Bitscale's public signal about Bitscale is hiring a Founding Engineering Lead in Gurgaon. Source: https://wellfound.com/jobs/5318339-founding-engineering-lead-ai-infra-agentic-engineering (2026-12-15).
+I saw Bitscale's public signal: Bitscale is hiring a Founding Engineering Lead in Gurgaon. Source: https://wellfound.com/jobs/5318339-founding-engineering-lead-ai-infra-agentic-engineering (2026-12-15).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

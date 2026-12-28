@@ -42,7 +42,7 @@ Subject: Idea for Refold AI integration rollout
 
 Hi Founder or Head of Engineering,
 
-I saw Refold AI's public signal about Refold AI is hiring a Forward Deployed Engineer in Bengaluru. Source: https://jobs.ashbyhq.com/refoldai/c37ea990-850c-4cc2-a4fb-d3066f08d952 (2026-11-19).
+I saw Refold AI's public signal: Refold AI is hiring a Forward Deployed Engineer in Bengaluru. Source: https://jobs.ashbyhq.com/refoldai/c37ea990-850c-4cc2-a4fb-d3066f08d952 (2026-11-19).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

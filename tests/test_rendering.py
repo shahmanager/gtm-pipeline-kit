@@ -3,8 +3,17 @@ from pathlib import Path
 from gtmkit.io import read_accounts
 from gtmkit.render import render_account
 from gtmkit.scoring import score_account
-from gtmkit.signals import build_hook, discovery_question, why_now
+from gtmkit.signals import build_hook, discovery_question, first_sentence, why_now
 from gtmkit.templates import render_emails
+
+
+def test_first_sentence_keeps_decimal_numbers():
+    text = "Reported 2.2x growth. Another sentence follows."
+    assert first_sentence(text) == "Reported 2.2x growth."
+    accounts = read_accounts("data/accounts.csv")
+    hook = build_hook(accounts[0]).text
+    assert "live.." not in hook
+    assert "2.2x" in hook
 
 
 def test_render_contains_required_sections():

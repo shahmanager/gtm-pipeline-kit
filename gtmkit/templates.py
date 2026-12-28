@@ -1,15 +1,16 @@
 from __future__ import annotations
 
 from .models import Account
-from .signals import signal_status
+from .signals import first_sentence, signal_status
 
 
 def _short_signal(account: Account) -> str:
-    signal = account.public_signal.strip()
+    signal = first_sentence(account.public_signal).rstrip(".!?")
     if not signal:
         return "your public hiring signal"
-    first_sentence = signal.split(".")[0].strip()
-    return first_sentence[:150]
+    if len(signal) <= 220:
+        return signal
+    return signal[:220].rsplit(" ", 1)[0] + "..."
 
 
 def _topic(account: Account) -> str:
@@ -36,7 +37,7 @@ def render_emails(account: Account) -> dict[str, dict[str, str]]:
     initial_subject = f"Idea for {company} {topic} rollout"
     initial_body = (
         f"Hi {persona},\n\n"
-        f"I saw {company}'s public signal about {signal_line}. {citation}.\n\n"
+        f"I saw {company}'s public signal: {signal_line}. {citation}.\n\n"
         "I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. "
         "I build AI workflows that have to work in the field.\n\n"
         "My proof points: CardDesk captured 500 plus leads across two live exhibitions, "

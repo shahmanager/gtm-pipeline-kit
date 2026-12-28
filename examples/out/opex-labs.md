@@ -42,7 +42,7 @@ Subject: Idea for Opex Labs integration rollout
 
 Hi Founder or Head of Engineering,
 
-I saw Opex Labs's public signal about Opex Labs is hiring a Forward Deployed Engineer in Delhi or remote India for enterprise AI solutions across SAP, Salesforce, Workday, ServiceNow, Shar. Source: https://wellfound.com/jobs/4484493-forward-deployed-engineer (2026-12-10).
+I saw Opex Labs's public signal: Opex Labs is hiring a Forward Deployed Engineer in Delhi or remote India for enterprise AI solutions across SAP, Salesforce, Workday, ServiceNow, SharePoint, Snowflake, and Databricks. Source: https://wellfound.com/jobs/4484493-forward-deployed-engineer (2026-12-10).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

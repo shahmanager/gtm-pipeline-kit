@@ -42,7 +42,7 @@ Subject: Idea for Arcfront GTM rollout
 
 Hi Founder or Director of Growth,
 
-I saw Arcfront's public signal about Arcfront is hiring a Growth Engineer in Bengaluru to build AI agents and internal products for customer acquisition. Source: https://jobs.ashbyhq.com/Arcfront/4b3c42bc-fd19-4366-8d69-6cd852417c6b (2026-12-01).
+I saw Arcfront's public signal: Arcfront is hiring a Growth Engineer in Bengaluru to build AI agents and internal products for customer acquisition. Source: https://jobs.ashbyhq.com/Arcfront/4b3c42bc-fd19-4366-8d69-6cd852417c6b (2026-12-01).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

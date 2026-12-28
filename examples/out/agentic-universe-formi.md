@@ -42,7 +42,7 @@ Subject: Idea for Agentic Universe (FORMI) GTM rollout
 
 Hi Founder or COO,
 
-I saw Agentic Universe (FORMI)'s public signal about Agentic Universe formerly Formi is a Bengaluru company founded in 2022 hiring a GTM Engineer. Source: https://wellfound.com/jobs/5377249-gtm-engineer (2026-12-21).
+I saw Agentic Universe (FORMI)'s public signal: Agentic Universe formerly Formi is a Bengaluru company founded in 2022 hiring a GTM Engineer. Source: https://wellfound.com/jobs/5377249-gtm-engineer (2026-12-21).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

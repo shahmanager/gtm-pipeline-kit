@@ -24,7 +24,7 @@ GreyLabs AI posted a public signal on 2026-07-04. That is the reason to start th
 
 ## Evidence backed hook
 
-GreyLabs AI's public signal points to a delivery gap: GreyLabs AI published a Q1 FY27 update on 2026-07-04 reporting 56 percent Live ARR growth in June, 2. A useful first conversation can test whether the team needs a builder who can sit with customers, ship integrations, and feed field learning back into product. Arya's relevant proof: CardDesk captured 500 plus leads across two live exhibitions, and QueryScope answered 18 held out text to SQL questions with deterministic SQL.
+GreyLabs AI's public signal points to a delivery gap: GreyLabs AI published a Q1 FY27 update on 2026-07-04 reporting 56 percent Live ARR growth in June, 2.2x voice AI minutes month over month, 21 new enterprise logos, and 30 plus deployments live. A useful first conversation can test whether the team needs a builder who can sit with customers, ship integrations, and feed field learning back into product. Arya's relevant proof: CardDesk captured 500 plus leads across two live exhibitions, and QueryScope answered 18 held out text to SQL questions with deterministic SQL.
 
 Citation: https://greylabs.ai/blog/q1-fy27-biggest-quarter-yet (2026-07-04)
 
@@ -42,7 +42,7 @@ Subject: Idea for GreyLabs AI GTM rollout
 
 Hi Founder or Head of Engineering,
 
-I saw GreyLabs AI's public signal about GreyLabs AI published a Q1 FY27 update on 2026-07-04 reporting 56 percent Live ARR growth in June, 2. Source: https://greylabs.ai/blog/q1-fy27-biggest-quarter-yet (2026-07-04).
+I saw GreyLabs AI's public signal: GreyLabs AI published a Q1 FY27 update on 2026-07-04 reporting 56 percent Live ARR growth in June, 2.2x voice AI minutes month over month, 21 new enterprise logos, and 30 plus deployments live. Source: https://greylabs.ai/blog/q1-fy27-biggest-quarter-yet (2026-07-04).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

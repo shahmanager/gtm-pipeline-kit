@@ -42,7 +42,7 @@ Subject: Idea for Isomorph AI AI rollout rollout
 
 Hi Founder,
 
-I saw Isomorph AI's public signal about Isomorph AI is hiring a Forward Deployed Engineer in Bengaluru to sit with early enterprise customers in finance and operations and ship apps and agen. Source: https://wellfound.com/jobs/5137295-founding-engineer-builder-experience-clone (2026-11-24).
+I saw Isomorph AI's public signal: Isomorph AI is hiring a Forward Deployed Engineer in Bengaluru to sit with early enterprise customers in finance and operations and ship apps and agents on its platform. Source: https://wellfound.com/jobs/5137295-founding-engineer-builder-experience-clone (2026-11-24).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

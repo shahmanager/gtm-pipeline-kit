@@ -42,7 +42,7 @@ Subject: Idea for Turing Enterprise AI AI rollout rollout
 
 Hi Head of Enterprise AI or Hiring Manager,
 
-I saw Turing Enterprise AI's public signal about Turing Enterprise AI is hiring a Forward Deployed Engineer in Mumbai for a distinct business unit building generative AI solutions for enterprises. Source: https://job-boards.greenhouse.io/turing/jobs/6301666004 (2026-12-18).
+I saw Turing Enterprise AI's public signal: Turing Enterprise AI is hiring a Forward Deployed Engineer in Mumbai for a distinct business unit building generative AI solutions for enterprises. Source: https://job-boards.greenhouse.io/turing/jobs/6301666004 (2026-12-18).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 

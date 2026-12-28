@@ -1,8 +1,16 @@
 from __future__ import annotations
 
+import re
 from datetime import date
 
 from .models import Account, Hook
+
+
+def first_sentence(text: str) -> str:
+    cleaned = " ".join(text.strip().split())
+    if not cleaned:
+        return ""
+    return re.split(r"(?<=[.!?])\s+", cleaned, maxsplit=1)[0].strip()
 
 SENDER_PROOF = (
     "CardDesk captured 500 plus leads across two live exhibitions, "
@@ -41,10 +49,9 @@ def build_hook(account: Account) -> Hook:
             source_url=None,
             source_date=None,
         )
-    signal = account.public_signal.strip()
-    first_sentence = signal.split(".")[0].strip()
+    signal = first_sentence(account.public_signal).rstrip(".!?")
     text = (
-        f"{account.company}'s public signal points to a delivery gap: {first_sentence}. "
+        f"{account.company}'s public signal points to a delivery gap: {signal}. "
         f"A useful first conversation can test whether the team needs a builder who can sit with customers, "
         f"ship integrations, and feed field learning back into product. "
         f"Arya's relevant proof: {SENDER_PROOF}"

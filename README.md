@@ -1,4 +1,4 @@
-# GTM Teardown Kit
+# GTM Pipeline Kit
 
 A local first GTM pipeline tool. It turns a target account list into scored outreach kits, tracks stages in a local log, and computes funnel metrics from real logs only. It never sends email or contacts anyone.
 
@@ -45,9 +45,11 @@ GreyLabs AI posted a public signal on 2026-07-04. That is the reason to start th
 
 ## Evidence backed hook
 
-GreyLabs AI's public signal points to a delivery gap: GreyLabs AI is hiring a Forward Deployed Engineer in Mumbai and Bengaluru. A useful first conversation can test whether the team needs a builder who can sit with customers, ship integrations, and feed field learning back into product. Arya's relevant proof: CardDesk captured 500 plus leads across two live exhibitions, and QueryScope answered 18 held out text to SQL questions with deterministic SQL.
+GreyLabs AI's public signal points to a delivery gap: GreyLabs AI published a Q1 FY27 update on 2026-07-04 reporting 56 percent Live ARR growth in June, 2.2x voice AI minutes month over month, 21 new enterprise logos, and 30 plus deployments live. A useful first conversation can test whether the team needs a builder who can sit with customers, ship integrations, and feed field learning back into product. Arya's relevant proof: CardDesk captured 500 plus leads across two live exhibitions, and QueryScope answered 18 held out text to SQL questions with deterministic SQL.
 
-Citation: https://careers.kula.ai/greylabs/14932-forward-deployed-engineer (2025-10-08)
+Citation: https://greylabs.ai/blog/q1-fy27-biggest-quarter-yet (2026-07-04)
+
+Hook verified: yes
 ```
 
 ## Pipeline files in examples/out
@@ -85,4 +87,7 @@ python -m gtmkit metrics --log examples/out/pipeline.jsonl --output examples/out
 
 ## Notes
 
-All account facts in data/accounts.csv are tied to public URLs and dates. If a fact cannot be verified, it is marked unverified and no hook is built on it. Demo metrics are labeled as demo and are not real outreach results.
+Every hook is built only when the account has a valid source URL and ISO date. Some job board dates came from search index metadata and need a quick check on the live page before real outreach. The account list is research, not a contacted list. Demo metrics are labeled as demo and are not real outreach results. No email was sent to anyone.
+## License
+
+MIT. See LICENSE.

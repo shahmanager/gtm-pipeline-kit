@@ -42,7 +42,7 @@ Subject: Idea for Vraify data pipeline rollout
 
 Hi Founder or Head of Engineering,
 
-I saw Vraify's public signal about Vraify is hiring a Forward Deployed Engineer in Mumbai and Bengaluru for AI data and evaluation solutions used to train AI models. Source: https://wellfound.com/jobs/5143379-forward-deployed-engineer-fde (2026-11-27).
+I saw Vraify's public signal: Vraify is hiring a Forward Deployed Engineer in Mumbai and Bengaluru for AI data and evaluation solutions used to train AI models. Source: https://wellfound.com/jobs/5143379-forward-deployed-engineer-fde (2026-11-27).
 
 I am Arya Shah, a computer engineering student at NMIMS Mumbai graduating in 2027. I build AI workflows that have to work in the field.
 
