@@ -18,7 +18,7 @@ def test_score_range_and_breakdown():
 def test_recent_signal_scores_full_recency():
     accounts = read_accounts("data/accounts.csv")
     account = accounts[0]
-    score = score_account(account, as_of=date(2025, 10, 10))
+    score = score_account(account, as_of=date(2026, 7, 5))
     assert score.breakdown["signal_recency"] == 20
 
 
