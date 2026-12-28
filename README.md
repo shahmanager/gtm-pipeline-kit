@@ -31,17 +31,17 @@ python -m gtmkit metrics --log examples/out/demo_pipeline_log.jsonl
 
 ## Fit score
 
-**88/100**
+**90/100**
 
 - ICP fit: 20/20
-- Signal Recency: 5/20
-- Persona Clarity: 20/20
-- Evidence Quality: 20/20
-- Wedge Fit: 20/20
+- Signal recency: 10/20
+- Persona clarity: 20/20
+- Evidence quality: 20/20
+- Wedge fit: 20/20
 
 ## Why now
 
-GreyLabs AI posted a public signal on 2025-10-08. That is the reason to start the conversation now. Source: https://careers.kula.ai/greylabs/14932-forward-deployed-engineer
+GreyLabs AI posted a public signal on 2026-07-04. That is the reason to start the conversation now. Source: https://greylabs.ai/blog/q1-fy27-biggest-quarter-yet
 
 ## Evidence backed hook
 
